@@ -1,5 +1,5 @@
 # NYRA_agent
-Nyra agent is an AI-powered Excel Add-in that lets you control, format, and automate spreadsheets using natural language (English or Greek) via a custom 1-click Ribbon button.
+Nyra agent is an AI-powered,cyberpunk style, Excel Add-in that lets you control, format, and automate spreadsheets using natural language (English or Greek) via a custom 1-click Ribbon button.
 Details:
 
 A free, AI-powered Excel Add-in that gives you **live, real-time interaction directly inside Microsoft Excel**. Edit, format, analyze, and automate your active workbook using natural language (English, Greek, or Greeklish) from a custom 1-click Ribbon button.
