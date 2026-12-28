@@ -4,7 +4,7 @@ Details:
 
 A free, AI-powered Excel Add-in that gives you **live, real-time interaction directly inside Microsoft Excel**. Edit, format, analyze, and automate your active workbook using natural language (English, Greek, or Greeklish) from a custom 1-click Ribbon button.
 
-You will need a Groq API key (takes 1 minute, no credit card required) to power the AI assistant. You can get one at [console.groq.com](https://console.groq.com) and paste it when prompted on first launch.
+You will need a Groq API key (takes 1 minute) to power the AI assistant. You can get one at [console.groq.com](https://console.groq.com) and paste it when prompted on first launch.
 
 <img width="724" height="637" alt="NYRA" src="https://github.com/user-attachments/assets/b9eda0ed-4915-400c-b3c5-5ff0ac323659" />
 
